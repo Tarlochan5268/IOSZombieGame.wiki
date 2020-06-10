@@ -1,0 +1,8 @@
+Welcome to the IOSZombieGame wiki!
+Steps To Make This Game
+1. Make new Project XCode
+2. Remove Game Scene all Code just leave Background color code
+3. Add resource images
+4. Add Launch Screen
+5. Add Background Image to Main Scene
+6. Add Zombie sprite to Main scene
