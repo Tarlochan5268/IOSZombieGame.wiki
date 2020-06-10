@@ -6,4 +6,8 @@ Steps To Make This Game
 4. Add Launch Screen
 5. Add Background Image to Main Scene
 6. Add Zombie sprite to Main scene
-7. Move Zombie on Screen
+7. Move Zombie on Screen<br>
+   i. Normal Movement<br>
+   ii. Vector Movement<br>
+   iii. Touch Movement<br>
+
