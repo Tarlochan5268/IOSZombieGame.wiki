@@ -5,13 +5,14 @@ Steps To Make This Game
 3. Add resource images
 4. Add Launch Screen
 5. Add Background Image to Main Scene
-6. Add Zombie sprite to Main scene
+6. Add Zombie sprite to the Main scene
 7. Move Zombie on Screen<br>
    i. Normal Movement<br>
    ii. Vector Movement<br>
    iii. Touch Movement<br>
-8. Playabale Area
+8. Playable Area
 9. Bounds Check
-10. Smooth Rotate Sprite
-11. Smooth Movement
-12. Action Spawn Enemy
+10. Make Utils Class for All the Maths Functions
+11. Smooth Rotate Sprite
+12. Smooth Movement
+13. Action Spawn Enemy
