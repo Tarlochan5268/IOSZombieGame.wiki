@@ -19,7 +19,14 @@ Steps To Make This Game
 14. Action Move Enemy<br>
    i.Sequence Action<br>
    ii. Wait For Duration Action<br>
-   iii. Run block Action<be>
-   iv. Reverse Action
-   v. Repeating Action
-
+   iii. Run block Action<br>
+   iv. Reverse Action<br>
+   v. Repeating Action<br>
+15. Periodic spawning<br>
+   i.Remove-from-parent Action<br>
+   ii. Animation Action<br>
+   iii. Stopping Action<br>
+   iv. Scale Action<br>
+   v. Rotate Action<br>
+   vi. Group Action<br>
+16. Collision detection
