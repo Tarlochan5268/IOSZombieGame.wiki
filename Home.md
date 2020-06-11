@@ -19,5 +19,7 @@ Steps To Make This Game
 14. Action Move Enemy<br>
    i.Sequence Action<br>
    ii. Wait For Duration Action<br>
-   iii. Run block Action<br>
+   iii. Run block Action<be>
+   iv. Reverse Action
+   v. Repeating Action
 
