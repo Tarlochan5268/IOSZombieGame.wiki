@@ -16,8 +16,8 @@ Steps To Make This Game
 11. Smooth Rotate Sprite
 12. Smooth Movement
 13. Action Spawn Enemy
-14. Action Move Enemy
-   i.Sequence Action
-   ii. Wait For Duration Action
-   iii. Run block Action
+14. Action Move Enemy<br>
+   i.Sequence Action<br>
+   ii. Wait For Duration Action<br>
+   iii. Run block Action<br>
 
