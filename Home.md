@@ -10,4 +10,8 @@ Steps To Make This Game
    i. Normal Movement<br>
    ii. Vector Movement<br>
    iii. Touch Movement<br>
-
+8. Playabale Area
+9. Bounds Check
+10. Smooth Rotate Sprite
+11. Smooth Movement
+12. Action Spawn Enemy
