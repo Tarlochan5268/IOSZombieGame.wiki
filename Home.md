@@ -30,3 +30,4 @@ Steps To Make This Game
    v. Rotate Action<br>
    vi. Group Action<br>
 16. Collision detection
+17. Collision detection Loop Problem Fix
