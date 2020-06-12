@@ -34,3 +34,4 @@ Steps To Make This Game
 18. Further Actions<br>
    i. Sound Action<br>
    ii. Sharing Action<br>
+19. Invincible Player After Collision
