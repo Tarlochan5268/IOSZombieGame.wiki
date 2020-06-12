@@ -31,3 +31,6 @@ Steps To Make This Game
    vi. Group Action<br>
 16. Collision detection
 17. Collision detection Loop Problem Fix
+18. Further Actions<br>
+   i. Sound Action<br>
+   ii. Sharing Action<br>
