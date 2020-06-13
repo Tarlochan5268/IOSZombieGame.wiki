@@ -39,3 +39,4 @@ Steps To Make This Game
 21. Game over scene
 22. Background music
 23. Main Menu Scene
+24. Camera Scene
